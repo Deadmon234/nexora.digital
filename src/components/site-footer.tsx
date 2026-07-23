@@ -56,7 +56,7 @@ export function SiteFooter() {
                   height={48}
                   className="rounded-full border border-white/15 bg-white/5"
                 />
-                <span className="text-xl font-black tracking-tight text-white">Nexora Digital</span>
+                <span className="text-xl font-black tracking-tight text-gray-400">Nexora Digital</span>
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/65">
                 Agence digitale premium au Cameroun. Sites web, e-commerce, applications sur mesure et accompagnement
