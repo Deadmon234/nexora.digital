@@ -22,22 +22,22 @@ export function ClientPortalDashboard() {
   return (
     <div className="space-y-6">
       <section className="grid gap-4 lg:grid-cols-2">
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-          <h2 className="text-2xl font-bold">Paiements</h2>
+        <div className="rounded-3xl border border-[#021E4C]/10 bg-white p-6 shadow-sm">
+          <h2 className="text-2xl font-bold text-[#021E4C]">Paiements</h2>
           <div className="mt-4 grid gap-3">
             {paymentMethods.map((method) => (
-              <div key={method} className="rounded-2xl border border-white/10 bg-slate-900/70 p-4 text-slate-200">{method}</div>
+              <div key={method} className="rounded-2xl border border-[#021E4C]/10 bg-[#f8fbff] p-4 text-[#021E4C]">{method}</div>
             ))}
           </div>
         </div>
 
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
-          <h2 className="text-2xl font-bold">Tickets de support</h2>
+        <div className="rounded-3xl border border-[#021E4C]/10 bg-white p-6 shadow-sm">
+          <h2 className="text-2xl font-bold text-[#021E4C]">Tickets de support</h2>
           <div className="mt-4 space-y-3">
             {tickets.map((ticket) => (
-              <div key={ticket.title} className="flex items-center justify-between rounded-2xl border border-white/10 bg-slate-900/70 p-4">
-                <span>{ticket.title}</span>
-                <span className="text-sm text-cyan-300">{ticket.status}</span>
+              <div key={ticket.title} className="flex items-center justify-between rounded-2xl border border-[#021E4C]/10 bg-[#f8fbff] p-4">
+                <span className="text-[#021E4C]">{ticket.title}</span>
+                <span className="text-sm text-[#0249AD]">{ticket.status}</span>
               </div>
             ))}
           </div>
@@ -45,10 +45,10 @@ export function ClientPortalDashboard() {
             <input
               value={ticketTitle}
               onChange={(e) => setTicketTitle(e.target.value)}
-              className="flex-1 rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400"
+              className="flex-1 rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15"
               placeholder="Créer un ticket"
             />
-            <button onClick={addTicket} className="rounded-xl bg-cyan-400 px-4 py-3 font-bold text-slate-950">Ajouter</button>
+            <button onClick={addTicket} className="rounded-xl bg-[#0249AD] px-4 py-3 font-bold text-white transition hover:bg-[#021E4C]">Ajouter</button>
           </div>
         </div>
       </section>

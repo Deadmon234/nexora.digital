@@ -71,12 +71,12 @@ export function DevisForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-3xl border border-white/10 bg-white/5 p-6">
+    <form onSubmit={handleSubmit} className="rounded-3xl border border-[#021E4C]/10 bg-white p-6 shadow-md shadow-[#0249AD]/5">
       <div className="grid gap-4 md:grid-cols-2">
         <input
           value={form.name}
           onChange={(e) => setForm({ ...form, name: e.target.value })}
-          className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400"
+          className="rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15"
           placeholder="Nom complet"
           required
         />
@@ -84,20 +84,20 @@ export function DevisForm() {
           value={form.email}
           onChange={(e) => setForm({ ...form, email: e.target.value })}
           type="email"
-          className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400"
+          className="rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15"
           placeholder="Email"
           required
         />
         <input
           value={form.company}
           onChange={(e) => setForm({ ...form, company: e.target.value })}
-          className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400"
+          className="rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15"
           placeholder="Entreprise"
         />
         <select
           value={form.service}
           onChange={(e) => setForm({ ...form, service: e.target.value })}
-          className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white"
+          className="rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15"
         >
           <option>Site vitrine</option>
           <option>E-commerce</option>
@@ -108,22 +108,22 @@ export function DevisForm() {
         <input
           value={form.budget}
           onChange={(e) => setForm({ ...form, budget: e.target.value })}
-          className="rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400 md:col-span-2"
+          className="rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15 md:col-span-2"
           placeholder="Budget estimé"
         />
         <textarea
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
-          className="min-h-32 rounded-xl border border-white/10 bg-slate-900 px-4 py-3 text-white placeholder:text-slate-400 md:col-span-2"
+          className="min-h-32 rounded-xl border border-[#021E4C]/10 bg-[#f8fbff] px-4 py-3 text-[#021E4C] placeholder:text-[#021E4C]/45 outline-none transition focus:border-[#0249AD] focus:ring-2 focus:ring-[#0249AD]/15 md:col-span-2"
           placeholder="Décrivez votre projet"
           required
         />
       </div>
 
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <button type="submit" className="rounded-xl bg-cyan-400 px-4 py-3 font-bold text-slate-950">Envoyer le devis</button>
-        {saved ? <span className="text-sm text-emerald-300">Votre demande de devis a bien été enregistrée.</span> : null}
-        {error ? <span className="text-sm text-rose-300">{error}</span> : null}
+        <button type="submit" className="rounded-xl bg-[#0249AD] px-4 py-3 font-bold text-white transition hover:bg-[#021E4C]">Envoyer le devis</button>
+        {saved ? <span className="text-sm text-[#108E61]">Votre demande de devis a bien été enregistrée.</span> : null}
+        {error ? <span className="text-sm text-rose-500">{error}</span> : null}
       </div>
     </form>
   );

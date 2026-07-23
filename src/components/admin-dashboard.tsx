@@ -50,46 +50,46 @@ export function AdminDashboard() {
     <div className="space-y-6">
       <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {metrics.map((metric) => (
-          <article key={metric.label} className="rounded-3xl border border-white/10 bg-white/5 p-5">
-            <div className="text-sm text-slate-300">{metric.label}</div>
-            <div className="mt-2 text-2xl font-bold text-cyan-300">{metric.value}</div>
+          <article key={metric.label} className="rounded-3xl border border-[#021E4C]/10 bg-white p-5 shadow-sm">
+            <div className="text-sm text-[#021E4C]/70">{metric.label}</div>
+            <div className="mt-2 text-2xl font-bold text-[#0249AD]">{metric.value}</div>
           </article>
         ))}
       </section>
 
-      <section className="rounded-3xl border border-white/10 bg-white/5 p-6">
-        <h2 className="text-2xl font-bold">Pipeline de projets</h2>
+      <section className="rounded-3xl border border-[#021E4C]/10 bg-white p-6 shadow-sm">
+        <h2 className="text-2xl font-bold text-[#021E4C]">Pipeline de projets</h2>
         <div className="mt-5 space-y-4">
           {pipeline.map((step) => (
             <div key={step.name}>
-              <div className="mb-2 flex items-center justify-between text-sm text-slate-200">
+              <div className="mb-2 flex items-center justify-between text-sm text-[#021E4C]/70">
                 <span>{step.name}</span>
                 <span>{step.completed}%</span>
               </div>
-              <div className="h-3 rounded-full bg-slate-900">
-                <div className="h-3 rounded-full bg-cyan-400" style={{ width: `${step.completed}%` }} />
+              <div className="h-3 rounded-full bg-[#021E4C]/10">
+                <div className="h-3 rounded-full bg-[#0249AD]" style={{ width: `${step.completed}%` }} />
               </div>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="rounded-3xl border border-white/10 bg-white/5 p-6">
-        <h2 className="text-2xl font-bold">Demandes de devis persistées</h2>
+      <section className="rounded-3xl border border-[#021E4C]/10 bg-white p-6 shadow-sm">
+        <h2 className="text-2xl font-bold text-[#021E4C]">Demandes de devis persistées</h2>
         <div className="mt-4 space-y-3">
           {quotes.length === 0 ? (
-            <p className="text-slate-300">Aucune demande pour le moment.</p>
+            <p className="text-[#021E4C]/70">Aucune demande pour le moment.</p>
           ) : (
             quotes.map((quote) => (
-              <article key={quote.id} className="rounded-2xl border border-white/10 bg-slate-900/70 p-4">
+              <article key={quote.id} className="rounded-2xl border border-[#021E4C]/10 bg-[#f8fbff] p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <div className="font-semibold">{quote.name}</div>
-                    <div className="text-sm text-slate-300">{quote.service} • {quote.company || "Sans entreprise"}</div>
+                    <div className="font-semibold text-[#021E4C]">{quote.name}</div>
+                    <div className="text-sm text-[#021E4C]/70">{quote.service} • {quote.company || "Sans entreprise"}</div>
                   </div>
-                  <a href={`/api/invoice/${quote.id}`} target="_blank" className="rounded-full bg-cyan-400 px-3 py-1 text-sm font-bold text-slate-950">PDF</a>
+                  <a href={`/api/invoice/${quote.id}`} target="_blank" className="rounded-full bg-[#0249AD] px-3 py-1 text-sm font-bold text-white">PDF</a>
                 </div>
-                <p className="mt-2 text-sm text-slate-300">{quote.message}</p>
+                <p className="mt-2 text-sm text-[#021E4C]/70">{quote.message}</p>
               </article>
             ))
           )}
